@@ -1,6 +1,6 @@
 # Hungary
 
-There are _13_ registered holidays for the **Hungary** provider in **2026**.
+There are _14_ registered holidays for the **Hungary** provider in **2026**.
 
 !!! info ""
 
@@ -26,6 +26,7 @@ There are _13_ registered holidays for the **Hungary** provider in **2026**.
 | :fontawesome-solid-leaf:{ .icon title="Regular holiday" } | 2026-08-20 | Thursday | State Foundation Day | Official |
 | :fontawesome-solid-leaf:{ .icon title="Regular holiday" } | 2026-10-23 | Friday | Memorial day of the 1956 Revolution | Official |
 | :fontawesome-solid-leaf:{ .icon title="Regular holiday" } | 2026-11-01 | Sunday | All Saints’ Day | Official |
+| :fontawesome-solid-leaf:{ .icon title="Regular holiday" } | 2026-12-24 | Thursday | Christmas Eve | Official |
 | :fontawesome-solid-leaf:{ .icon title="Regular holiday" } | 2026-12-25 | Friday | Christmas | Official |
 | :fontawesome-solid-leaf:{ .icon title="Regular holiday" } | 2026-12-26 | Saturday | Second Christmas Day | Official |
 
@@ -46,4 +47,6 @@ the holidays given by the **Hungary** Holiday provider.
 1. [https://en.wikipedia.org/wiki/Public_holidays_in_Hungary](https://en.wikipedia.org/wiki/Public_holidays_in_Hungary)
    
 1. [https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1gi_%C3%BCnnepek_%C3%A9s_eml%C3%A9knapok_list%C3%A1ja](https://hu.wikipedia.org/wiki/Magyarorsz%C3%A1gi_%C3%BCnnepek_%C3%A9s_eml%C3%A9knapok_list%C3%A1ja)
+   
+1. [https://njt.jog.gov.hu/jogszabaly/2026-72-00-00](https://njt.jog.gov.hu/jogszabaly/2026-72-00-00)
    
