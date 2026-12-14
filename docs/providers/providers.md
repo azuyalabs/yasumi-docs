@@ -6,7 +6,7 @@ official holidays and non-working days, however other type of holidays or events
 
 ## Coverage
 
-The latest release of Yasumi supports 158 providers (50
+The latest release of Yasumi supports 159 providers (51
 countries and 108 subdivisions):
 
 ![World Map showing supported providers](../assets/img/map_providers.svg)
@@ -483,6 +483,9 @@ countries and 108 subdivisions):
 - [UnitedKingdom/Wales](gb-wls.md )
 
 
+- [Uzbekistan](uz.md )
+
+
 - [Venezuela](ve.md )
 
 
@@ -499,7 +502,7 @@ countries and 108 subdivisions):
     stroke-linejoin: round;
     stroke-linecap: round;
 
-    #AD, #AR, #AU, #AT, #BE, #BA, #BR, #BG, #CA, #CO, #HR, #CZ, #DK, #EC, #EE, #FI, #FR, #GE, #DE, #GR, #HU, #IR, #IE, #IT, #JP, #KE, #LV, #LT, #LU, #MX, #NL, #NZ, #NO, #PL, #PT, #RO, #RU, #SM, #SK, #SI, #ZA, #KR, #ES, #SE, #CH, #TR, #US, #UA, #GB, #VE {
+    #AD, #AR, #AU, #AT, #BE, #BA, #BR, #BG, #CA, #CO, #HR, #CZ, #DK, #EC, #EE, #FI, #FR, #GE, #DE, #GR, #HU, #IR, #IE, #IT, #JP, #KE, #LV, #LT, #LU, #MX, #NL, #NZ, #NO, #PL, #PT, #RO, #RU, #SM, #SK, #SI, #ZA, #KR, #ES, #SE, #CH, #TR, #US, #UA, #GB, #UZ, #VE {
         fill: #028090;
     }
   }

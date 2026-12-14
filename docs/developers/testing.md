@@ -106,6 +106,8 @@ The tests are grouped in some test suites to make testing a bit easier:
 
 - **"UnitedKingdom"**: For separately testing the [United Kingdom](../providers/gb.md) Holiday Provider
 
+- **"Uzbekistan"**: For separately testing the [Uzbekistan](../providers/uz.md) Holiday Provider
+
 - **"Venezuela"**: For separately testing the [Venezuela](../providers/ve.md) Holiday Provider
 
 You will need a working installation of [Composer](https://getcomposer.org/ "Composer") before continuing.
