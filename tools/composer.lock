@@ -12,7 +12,7 @@
             "dist": {
                 "type": "path",
                 "url": "../../yasumi",
-                "reference": "155eb4184ddfaa866f0869a9db0999cc392f0448"
+                "reference": "d2fa2136388e068b9501fb0a55ffcb11293af468"
             },
             "require": {
                 "php": ">=8.2"
